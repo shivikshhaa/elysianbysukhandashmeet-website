@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Reviews | Elysian by Sukh and Ashmeet</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Sticky Header & Navigation -->
+    <header id="navbar">
+        <div class="centralbox nav-wrap">
+            <a class="brand-link" href="./index.html">
+                <img class="brand-logo" src="./images/elysian-logo.png" alt="Elysian by Sukh and Ashmeet Logo">
+                <span class="brand-text-group">
+                    <span class="brand-name">Elysian</span>
+                    <span class="brand-tagline">BY SUKH &amp; ASHMEET</span>
+                </span>
+            </a>
+
+            <div class="nav-actions">
+                <a class="btn btn-gold btn-small" href="./book.html">Book Now</a>
+                <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            </div>
+
+            <nav aria-label="Primary Navigation">
+                <ul id="nav-links" class="nav-links">
+                    <li><a class="nav-link" href="./index.html">Home</a></li>
+                    <li><a class="nav-link" href="./about.html">About</a></li>
+                    <li><a class="nav-link" href="./services.html">Services</a></li>
+                    <li><a class="nav-link" href="./gallery.html">Gallery</a></li>
+                    <li><a class="nav-link active" href="./reviews.html">Reviews</a></li>
+                    <li><a class="nav-link" href="./book.html">Book &amp; Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <div class="centralbox">
+                <span class="eyebrow">Verified Client Feedback</span>
+                <h1>Google Reviews</h1>
+                <p>Read real experiences shared by guests who visited Elysian by Sukh and Ashmeet in Vishnupuri Nx Colony, Indore.</p>
+            </div>
+        </section>
+
+        <!-- Rating Overview & Filter -->
+        <section class="section-pad section-ivory">
+            <div class="centralbox">
+                <div class="rating-banner">
+                    <div>
+                        <span class="eyebrow">Google Maps Reputation</span>
+                        <h2 class="rating-score">4.8 / 5.0 Stars</h2>
+                        <p>Praised for Hydra Facials, haircuts, global colour, mani-pedi, hygiene, and warm hospitality.</p>
+                    </div>
+                    <div class="btn-group">
+                        <a class="btn btn-gold" href="https://maps.app.goo.gl/rA5EhUtUKKYXunSN7" target="_blank">View on Google Maps</a>
+                        <a class="btn btn-navy" href="./book.html">Book Appointment</a>
+                    </div>
+                </div>
+
+                <div id="review-filters" class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="all">All Reviews</button>
+                    <button type="button" class="filter-btn" data-filter="skin">Skin &amp; Facial</button>
+                    <button type="button" class="filter-btn" data-filter="hair">Hair &amp; Colour</button>
+                    <button type="button" class="filter-btn" data-filter="nails">Nails &amp; Spa</button>
+                    <button type="button" class="filter-btn" data-filter="hospitality">Staff &amp; Ambience</button>
+                </div>
+
+                <div class="grid-3">
+                    <!-- Skin & Facial Reviews -->
+                    <article class="card review-card" data-category="skin">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Skin &amp; Facial</span>
+                        <p>"I took hydra facial here. It was very nice and extremely relaxing. Ruchi ma'am was very helpful and comforting."</p>
+                        <p class="review-author">Rachna Mishra</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="skin">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Skin &amp; Facial</span>
+                        <p>"Elysian is a great salon, and since I started getting Hydra Facial, I have noticed a significant difference in my skin. The redness has reduced and the texture of my skin has improved significantly."</p>
+                        <p class="review-author">Alisha Khan</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="skin">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Skin &amp; Facial</span>
+                        <p>"My skin feels so fresh and glowing! Ruchi's gentle touch and peaceful vibe made the whole experience truly relaxing."</p>
+                        <p class="review-author">Bhawna Jain</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="skin">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Skin &amp; Facial</span>
+                        <p>"Ruchi mam thank you so much, wonderful experience and amazing facilities. I'm very happy."</p>
+                        <p class="review-author">Anjali Singh Parihar</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <!-- Hair & Colour Reviews -->
+                    <article class="card review-card" data-category="hair">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Hair &amp; Colour</span>
+                        <p>"I have taken global with highlighting and I liked the services very much. Thank you team Elysian for the beautiful colour."</p>
+                        <p class="review-author">Gurvinder</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hair">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Hair &amp; Colour</span>
+                        <p>"Wonderful experience, got my daughter's hair wash and conditioning... Soft, silky hair... She is super happy."</p>
+                        <p class="review-author">Shilpa Rajpal</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hair">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Hair &amp; Colour</span>
+                        <p>"Want to thank for the wonderful service today. The shampoo and conditioner you used were absolutely amazing... my hair feels so soft, smooth and refreshed. Looking forward to my next visit."</p>
+                        <p class="review-author">Pari Narang</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hair">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Hair &amp; Colour</span>
+                        <p>"Beautiful haircut! Nice experience."</p>
+                        <p class="review-author">Deeksha Gupta</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hair">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Hair &amp; Colour</span>
+                        <p>"Beautiful haircut, I'm very happy. Layer cut turned out great."</p>
+                        <p class="review-author">Komal Explores (Local Guide)</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hair">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Hair &amp; Colour</span>
+                        <p>"Excellent service, very friendly staff, and a perfect haircut. Truly satisfied and highly recommended!"</p>
+                        <p class="review-author">Muskan Kushwah</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hair">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Hair &amp; Colour</span>
+                        <p>"Taken haircut from this salon and I am very happy and satisfied. Must visit."</p>
+                        <p class="review-author">Karu Tomar</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hair">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Hair &amp; Colour</span>
+                        <p>"Perfect staff, very much satisfied, they know what they are doing. I took haircut and other services also multiple times."</p>
+                        <p class="review-author">Ashwini Pandey</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <!-- Nails & Spa Reviews -->
+                    <article class="card review-card" data-category="nails">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Nails &amp; Spa</span>
+                        <p>"Mani pedi is really really good.. staff behavior is also nice, good hygiene.. best salon near me."</p>
+                        <p class="review-author">Priyanshi Patel</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="nails">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Nails &amp; Spa</span>
+                        <p>"Great service by the staff, really had a great time. Bharti one of their staff was too good—best massage and relaxing time I had over there."</p>
+                        <p class="review-author">Pinki Jadon</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="nails">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Nails &amp; Spa</span>
+                        <p>"Best service by Bharti didi!"</p>
+                        <p class="review-author">Anjali Parmar</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <!-- Staff & Ambience Reviews -->
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"Excellent service by Sukh and staff, very friendly and excellent knowledge about products. I love to take services from Elysian. Very neat, clean and hygienic service."</p>
+                        <p class="review-author">Inderdeep Bhatia (Local Guide)</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"I enjoyed the servicing a lot. The ambience is amazing especially they play music while working this makes the environment more chilling. The staff is very polite, overall an amazing place."</p>
+                        <p class="review-author">Neha Mewada</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"I've had an amazing experience here, the staff and owner are absolutely incredible and the service is also very good and affordable and the haircuts are wow. Must visit!"</p>
+                        <p class="review-author">Simran Sharma</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"I had a wonderful experience at Elysian by Sukh &amp; Ashmeet salon. The staff was professional, polite and made me feel completely at ease. Highly recommend for top-notch beauty service in a relaxing environment."</p>
+                        <p class="review-author">Anamika Raikwar</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"This salon is amazing in this Vishnupuri area... Their staff's behavior is nice... Interior of salon, behavior of staff is great and affordable. In short Elysian by Sukh &amp; Ashmeet is amazing."</p>
+                        <p class="review-author">Ishu Patidar</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"Very good services, well trained staff, hygienic atmosphere. Kudos!"</p>
+                        <p class="review-author">Amanpreet Bagga</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"Bahut accha experience raha, pura look change ho gaya! (Great experience, transformed my complete look!)"</p>
+                        <p class="review-author">Vaishnavi Gupta</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"Excellent service and very fast, happy with the staff and presentation of salon. Must visit salon."</p>
+                        <p class="review-author">Dr. Neeta R Arora</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"It was my first experience meeting ma'am as well as for her services... both were awesome. Loved services and her hospitality was super awesome."</p>
+                        <p class="review-author">Jyoti Hirpathak (Local Guide)</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"I recently visited here, staff's nature is very nice and ma'am is very good. I refer you all to visit there, I am sure you will definitely love their work."</p>
+                        <p class="review-author">Arpita Yadav</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"Amazing experience first time I have taken from here, believe me it's the place you guys should try once."</p>
+                        <p class="review-author">Payal Chaurasia</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"Services are too good and ma'am's nature was cute... I am very satisfied by services and their nature towards their customers."</p>
+                        <p class="review-author">Alka</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"The atmosphere and the staff services are so cool, and provided quality services."</p>
+                        <p class="review-author">Hrishita Kushwah</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+
+                    <article class="card review-card" data-category="hospitality">
+                        <p class="review-stars">5.0 Stars</p>
+                        <span class="card-tag">Staff &amp; Ambience</span>
+                        <p>"Nice service, love the work."</p>
+                        <p class="review-author">Vansh Saluja</p>
+                        <p class="review-source">Google Review</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="centralbox grid-3">
+            <div>
+                <h3>Elysian by Sukh &amp; Ashmeet</h3>
+                <p>Serving Indore for 20 years with complete hair, skin, makeup, nail, and customisable beauty packages in a warm, hygienic luxury space.</p>
+                <p><strong>Hours:</strong> Monday - Sunday, 11:00 AM - 8:00 PM</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./services.html">Services &amp; Packages</a></li>
+                    <li><a href="./gallery.html">Portfolio Gallery</a></li>
+                    <li><a href="./reviews.html">Google Reviews</a></li>
+                    <li><a href="./book.html">Book &amp; Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Visit &amp; Connect</h4>
+                <p>Tera Regency, 147 E, Vishnupuri Nx Colony, Vishnu Puri Colony, Indore, Madhya Pradesh 452014</p>
+                <p><strong>Phone / WhatsApp:</strong> <a href="tel:9049922243">9049922243</a></p>
+                <p><a href="https://maps.app.goo.gl/rA5EhUtUKKYXunSN7" target="_blank">Open in Google Maps</a></p>
+                <p><a href="https://www.instagram.com/elysianbysukhandashmeet?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==" target="_blank">Instagram: @elysianbysukhandashmeet</a></p>
+            </div>
+        </div>
+        <div class="centralbox footer-bottom">
+            <p>&copy; 2026 Elysian by Sukh and Ashmeet. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>

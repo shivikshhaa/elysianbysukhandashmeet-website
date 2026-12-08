@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Elysian by Sukh and Ashmeet</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Sticky Header & Navigation -->
+    <header id="navbar">
+        <div class="centralbox nav-wrap">
+            <a class="brand-link" href="./index.html">
+                <img class="brand-logo" src="./images/elysian-logo.png" alt="Elysian by Sukh and Ashmeet Logo">
+                <span class="brand-text-group">
+                    <span class="brand-name">Elysian</span>
+                    <span class="brand-tagline">BY SUKH &amp; ASHMEET</span>
+                </span>
+            </a>
+
+            <div class="nav-actions">
+                <a class="btn btn-gold btn-small" href="./book.html">Book Now</a>
+                <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            </div>
+
+            <nav aria-label="Primary Navigation">
+                <ul id="nav-links" class="nav-links">
+                    <li><a class="nav-link" href="./index.html">Home</a></li>
+                    <li><a class="nav-link" href="./about.html">About</a></li>
+                    <li><a class="nav-link" href="./services.html">Services</a></li>
+                    <li><a class="nav-link active" href="./gallery.html">Gallery</a></li>
+                    <li><a class="nav-link" href="./reviews.html">Reviews</a></li>
+                    <li><a class="nav-link" href="./book.html">Book &amp; Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <div class="centralbox">
+                <span class="eyebrow">Real Client Work &amp; Studio Space</span>
+                <h1>Portfolio Gallery</h1>
+                <p>Browse real makeup, hairstyling, hair colour, nail art, and salon interior photos from Elysian by Sukh and Ashmeet. Click any photo to enlarge.</p>
+            </div>
+        </section>
+
+        <!-- Filterable Gallery Grid -->
+        <section class="section-pad section-ivory">
+            <div class="centralbox">
+                <div id="gallery-filters" class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="all">All (25)</button>
+                    <button type="button" class="filter-btn" data-filter="makeup">Makeup (7)</button>
+                    <button type="button" class="filter-btn" data-filter="hair">Hair (7)</button>
+                    <button type="button" class="filter-btn" data-filter="nails">Nails (4)</button>
+                    <button type="button" class="filter-btn" data-filter="interior">Salon Interior (7)</button>
+                </div>
+
+                <div id="gallery-grid" class="grid-3">
+                    <!-- Makeup Photos -->
+                    <article class="gallery-item" data-category="makeup">
+                        <img class="gallery-thumb" src="./images/makeup-bridal-red.jpg" alt="Royal red bridal makeup with kundan jewelry">
+                        <div>
+                            <p class="gallery-caption">Royal Red Bridal Look</p>
+                            <p class="gallery-meta">Category: Makeup Artistry</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="makeup">
+                        <img class="gallery-thumb" src="./images/makeup-bridal-glam.jpg" alt="Bridal soft matte makeup with winged liner and nails">
+                        <div>
+                            <p class="gallery-caption">Bridal Glam &amp; Nails</p>
+                            <p class="gallery-meta">Category: Makeup Artistry</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="makeup">
+                        <img class="gallery-thumb" src="./images/makeup-pastel-bride.jpg" alt="Soft pastel engagement makeup look">
+                        <div>
+                            <p class="gallery-caption">Pastel Engagement Glow</p>
+                            <p class="gallery-meta">Category: Makeup Artistry</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="makeup">
+                        <img class="gallery-thumb" src="./images/makeup-reception-glam.jpg" alt="Reception glam makeup with textured low ponytail">
+                        <div>
+                            <p class="gallery-caption">Reception Elegance</p>
+                            <p class="gallery-meta">Category: Makeup Artistry</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="makeup">
+                        <img class="gallery-thumb" src="./images/makeup-emerald-glam.jpg" alt="Emerald evening makeup look with kundan choker">
+                        <div>
+                            <p class="gallery-caption">Emerald Festive Glam</p>
+                            <p class="gallery-meta">Category: Makeup Artistry</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="makeup">
+                        <img class="gallery-thumb" src="./images/makeup-rose-shimmer.jpg" alt="Rose-gold shimmer eyeshadow close-up">
+                        <div>
+                            <p class="gallery-caption">Rose-Gold Eye Detail</p>
+                            <p class="gallery-meta">Category: Makeup Artistry</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="makeup">
+                        <img class="gallery-thumb" src="./images/makeup-evening-party.png" alt="Evening cocktail makeup look in black gown">
+                        <div>
+                            <p class="gallery-caption">Evening Party Look</p>
+                            <p class="gallery-meta">Category: Makeup Artistry</p>
+                        </div>
+                    </article>
+
+                    <!-- Hair Photos -->
+                    <article class="gallery-item" data-category="hair">
+                        <img class="gallery-thumb" src="./images/hair-highlights-curls.jpg" alt="Caramel highlights and soft curls at Elysian">
+                        <div>
+                            <p class="gallery-caption">Caramel Highlights &amp; Curls</p>
+                            <p class="gallery-meta">Category: Hair Care &amp; Colour</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="hair">
+                        <img class="gallery-thumb" src="./images/hair-wine-balayage.png" alt="Wine burgundy balayage hair waves">
+                        <div>
+                            <p class="gallery-caption">Wine Balayage Waves</p>
+                            <p class="gallery-meta">Category: Hair Care &amp; Colour</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="hair">
+                        <img class="gallery-thumb" src="./images/hair-floral-halfup.jpg" alt="Half-up curls with dusty pink floral clip">
+                        <div>
+                            <p class="gallery-caption">Floral Half-Up Curls</p>
+                            <p class="gallery-meta">Category: Hair Care &amp; Colour</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="hair">
+                        <img class="gallery-thumb" src="./images/hair-butterfly-curls.jpg" alt="Soft curls accented with pink butterfly pins">
+                        <div>
+                            <p class="gallery-caption">Butterfly Pin Curls</p>
+                            <p class="gallery-meta">Category: Hair Care &amp; Colour</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="hair">
+                        <img class="gallery-thumb" src="./images/hair-lavender-waves.png" alt="Wavy hair styled with lavender flowers">
+                        <div>
+                            <p class="gallery-caption">Lavender Floral Waves</p>
+                            <p class="gallery-meta">Category: Hair Care &amp; Colour</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="hair">
+                        <img class="gallery-thumb" src="./images/hair-gold-braid.png" alt="Voluminous braid with gold butterfly accessories">
+                        <div>
+                            <p class="gallery-caption">Textured Gold Braid</p>
+                            <p class="gallery-meta">Category: Hair Care &amp; Colour</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="hair">
+                        <img class="gallery-thumb" src="./images/hair-fresh-flowers.png" alt="Cascading bridal curls adorned with fresh white flowers">
+                        <div>
+                            <p class="gallery-caption">Fresh Flower Cascading Hair</p>
+                            <p class="gallery-meta">Category: Hair Care &amp; Colour</p>
+                        </div>
+                    </article>
+
+                    <!-- Nails Photos -->
+                    <article class="gallery-item" data-category="nails">
+                        <img class="gallery-thumb" src="./images/nails-pink-chrome.png" alt="Pink metallic chrome nail extensions with crystals">
+                        <div>
+                            <p class="gallery-caption">Rose Chrome &amp; Crystals</p>
+                            <p class="gallery-meta">Category: Nails &amp; Mani-Pedi</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="nails">
+                        <img class="gallery-thumb" src="./images/nails-glitter-bow.png" alt="Almond nude nails with silver glitter tips and bow charms">
+                        <div>
+                            <p class="gallery-caption">Glitter French &amp; Bow Charms</p>
+                            <p class="gallery-meta">Category: Nails &amp; Mani-Pedi</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="nails">
+                        <img class="gallery-thumb" src="./images/nails-french-glitter.png" alt="White French tip extensions with silver glitter accent nails">
+                        <div>
+                            <p class="gallery-caption">Bridal French &amp; Silver Sparkle</p>
+                            <p class="gallery-meta">Category: Nails &amp; Mani-Pedi</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="nails">
+                        <img class="gallery-thumb" src="./images/nails-french-bow.png" alt="Soft pink French almond nails with white bow art">
+                        <div>
+                            <p class="gallery-caption">Classic French Bow Art</p>
+                            <p class="gallery-meta">Category: Nails &amp; Mani-Pedi</p>
+                        </div>
+                    </article>
+
+                    <!-- Salon Interior Photos -->
+                    <article class="gallery-item" data-category="interior">
+                        <img class="gallery-thumb" src="./images/salon-reception.jpg" alt="Elysian reception desk with gold logo wall">
+                        <div>
+                            <p class="gallery-caption">Reception &amp; Welcome Desk</p>
+                            <p class="gallery-meta">Category: Salon Interior</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="interior">
+                        <img class="gallery-thumb" src="./images/salon-floor.jpg" alt="Main styling floor and reception view">
+                        <div>
+                            <p class="gallery-caption">Main Salon Floor</p>
+                            <p class="gallery-meta">Category: Salon Interior</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="interior">
+                        <img class="gallery-thumb" src="./images/salon-makeup-mirrors.png" alt="Makeup vanity mirrors with warm studio lights">
+                        <div>
+                            <p class="gallery-caption">Lit Makeup Vanity Station</p>
+                            <p class="gallery-meta">Category: Salon Interior</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="interior">
+                        <img class="gallery-thumb" src="./images/salon-hair-stations.jpg" alt="Hair styling stations with walnut mirrors and navy chairs">
+                        <div>
+                            <p class="gallery-caption">Hair Styling Stations</p>
+                            <p class="gallery-meta">Category: Salon Interior</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="interior">
+                        <img class="gallery-thumb" src="./images/salon-wash-lounge.jpg" alt="Hair wash station and pedicure spa chairs">
+                        <div>
+                            <p class="gallery-caption">Wash &amp; Pedicure Lounge</p>
+                            <p class="gallery-meta">Category: Salon Interior</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="interior">
+                        <img class="gallery-thumb" src="./images/salon-facial-room.png" alt="Private Hydra Facial and spa treatment beds">
+                        <div>
+                            <p class="gallery-caption">Facial &amp; Spa Suite</p>
+                            <p class="gallery-meta">Category: Salon Interior</p>
+                        </div>
+                    </article>
+
+                    <article class="gallery-item" data-category="interior">
+                        <img class="gallery-thumb" src="./images/salon-product-shelf.jpg" alt="Walnut product display shelving inside Elysian">
+                        <div>
+                            <p class="gallery-caption">Professional Hair Care Display</p>
+                            <p class="gallery-meta">Category: Salon Interior</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Instagram Reels & Transformations Banner -->
+        <section class="section-pad section-walnut">
+            <div class="centralbox text-center">
+                <span class="eyebrow">See More Transformations</span>
+                <h2>Watch Our Latest Reels on Instagram</h2>
+                <hr class="gold-rule gold-rule-center">
+                <p>Explore bridal transitions, hair colour reveals, and daily salon work directly on our official Instagram page.</p>
+                <div class="btn-group">
+                    <a class="btn btn-gold" href="https://www.instagram.com/elysianbysukhandashmeet?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==" target="_blank">Open @elysianbysukhandashmeet</a>
+                    <a class="btn btn-outline-light" href="./book.html">Book Your Look</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Photo Preview Modal (JS Controlled) -->
+    <div id="photo-modal" class="modal-overlay is-hidden">
+        <div class="modal-box">
+            <img id="modal-image" class="modal-img" src="./images/salon-reception.jpg" alt="Selected salon work preview">
+            <h3 id="modal-caption">Salon Preview</h3>
+            <button type="button" id="modal-close" class="btn btn-navy btn-small">Close Preview</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="centralbox grid-3">
+            <div>
+                <h3>Elysian by Sukh &amp; Ashmeet</h3>
+                <p>Serving Indore for 20 years with complete hair, skin, makeup, nail, and customisable beauty packages in a warm, hygienic luxury space.</p>
+                <p><strong>Hours:</strong> Monday - Sunday, 11:00 AM - 8:00 PM</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./services.html">Services &amp; Packages</a></li>
+                    <li><a href="./gallery.html">Portfolio Gallery</a></li>
+                    <li><a href="./reviews.html">Google Reviews</a></li>
+                    <li><a href="./book.html">Book &amp; Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Visit &amp; Connect</h4>
+                <p>Tera Regency, 147 E, Vishnupuri Nx Colony, Vishnu Puri Colony, Indore, Madhya Pradesh 452014</p>
+                <p><strong>Phone / WhatsApp:</strong> <a href="tel:9049922243">9049922243</a></p>
+                <p><a href="https://maps.app.goo.gl/rA5EhUtUKKYXunSN7" target="_blank">Open in Google Maps</a></p>
+                <p><a href="https://www.instagram.com/elysianbysukhandashmeet?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==" target="_blank">Instagram: @elysianbysukhandashmeet</a></p>
+            </div>
+        </div>
+        <div class="centralbox footer-bottom">
+            <p>&copy; 2026 Elysian by Sukh and Ashmeet. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>

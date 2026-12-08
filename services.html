@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services &amp; Packages | Elysian by Sukh and Ashmeet</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Sticky Header & Navigation -->
+    <header id="navbar">
+        <div class="centralbox nav-wrap">
+            <a class="brand-link" href="./index.html">
+                <img class="brand-logo" src="./images/elysian-logo.png" alt="Elysian by Sukh and Ashmeet Logo">
+                <span class="brand-text-group">
+                    <span class="brand-name">Elysian</span>
+                    <span class="brand-tagline">BY SUKH &amp; ASHMEET</span>
+                </span>
+            </a>
+
+            <div class="nav-actions">
+                <a class="btn btn-gold btn-small" href="./book.html">Book Now</a>
+                <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            </div>
+
+            <nav aria-label="Primary Navigation">
+                <ul id="nav-links" class="nav-links">
+                    <li><a class="nav-link" href="./index.html">Home</a></li>
+                    <li><a class="nav-link" href="./about.html">About</a></li>
+                    <li><a class="nav-link active" href="./services.html">Services</a></li>
+                    <li><a class="nav-link" href="./gallery.html">Gallery</a></li>
+                    <li><a class="nav-link" href="./reviews.html">Reviews</a></li>
+                    <li><a class="nav-link" href="./book.html">Book &amp; Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Banner -->
+        <section class="page-banner">
+            <div class="centralbox">
+                <span class="eyebrow">All Beauty &amp; Grooming Under One Roof</span>
+                <h1>Services &amp; Customisable Packages</h1>
+                <p>We offer every salon, beauty, hair, makeup, and nail service. All packages are customisable after a quick consultation on WhatsApp.</p>
+            </div>
+        </section>
+
+        <!-- Service Category Filter & Cards -->
+        <section class="section-pad section-ivory">
+            <div class="centralbox">
+                <div class="text-center">
+                    <span class="eyebrow">Explore By Category</span>
+                    <h2>Complete Salon Offerings</h2>
+                    <hr class="gold-rule gold-rule-center">
+                    <p>Select a category below to filter our service areas. Consultation-based pricing ensures you only pay for what fits your look and needs.</p>
+                </div>
+
+                <div id="service-filters" class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="all">All Services</button>
+                    <button type="button" class="filter-btn" data-filter="hair">Hair Care &amp; Colour</button>
+                    <button type="button" class="filter-btn" data-filter="makeup">Makeup Artistry</button>
+                    <button type="button" class="filter-btn" data-filter="nails">Nails &amp; Mani-Pedi</button>
+                    <button type="button" class="filter-btn" data-filter="skin">Skin &amp; Beauty</button>
+                </div>
+
+                <div class="grid-2">
+                    <article class="card service-card" data-category="hair">
+                        <div class="media-frame">
+                            <img class="card-img" src="./images/hair-wine-balayage.png" alt="Burgundy wine balayage waves styled at Elysian">
+                        </div>
+                        <span class="card-tag">Hair Studio</span>
+                        <h3>Hair Cuts, Colour &amp; Treatments</h3>
+                        <p>From everyday precision trims and nourishing washes to complete colour transformations and bridal hairstyling.</p>
+                        <ul class="card-list">
+                            <li>Layer Cuts, Trims &amp; Blow-Dry Styling</li>
+                            <li>Global Hair Colour, Balayage &amp; Highlights</li>
+                            <li>Deep Conditioning, Hair Spa &amp; Repair Treatments</li>
+                            <li>Bridal Braids, Floral Half-Up &amp; Festive Curls</li>
+                        </ul>
+                        <a class="btn btn-navy btn-small" href="./book.html">Inquire on WhatsApp</a>
+                    </article>
+
+                    <article class="card service-card" data-category="makeup">
+                        <div class="media-frame">
+                            <img class="card-img" src="./images/makeup-bridal-glam.jpg" alt="Bridal makeup and jewelry styling at Elysian">
+                        </div>
+                        <span class="card-tag">Makeup Artistry</span>
+                        <h3>Bridal, Engagement &amp; Party Makeup</h3>
+                        <p>Tailored skin-like finishes, soft glam eyes, and long-wear looks crafted for Indian weddings and celebrations.</p>
+                        <ul class="card-list">
+                            <li>Royal Bridal &amp; Reception Makeup</li>
+                            <li>Engagement, Sangeet &amp; Haldi Looks</li>
+                            <li>Party &amp; Cocktail Evening Makeup</li>
+                            <li>Hairstyling &amp; Outfit Draping Coordination</li>
+                        </ul>
+                        <a class="btn btn-navy btn-small" href="./book.html">Book Makeup Consultation</a>
+                    </article>
+
+                    <article class="card service-card" data-category="nails">
+                        <div class="media-frame">
+                            <img class="card-img" src="./images/nails-pink-chrome.png" alt="Pink chrome nail extensions with crystal stones at Elysian">
+                        </div>
+                        <span class="card-tag">Nail Studio</span>
+                        <h3>Nail Extensions, Art &amp; Mani-Pedi</h3>
+                        <p>Clean cuticle care, durable extensions, and delicate custom nail designs for weddings or everyday elegance.</p>
+                        <ul class="card-list">
+                            <li>Gel &amp; Acrylic Nail Extensions</li>
+                            <li>French Tips, Chrome &amp; Glitter Finishes</li>
+                            <li>3D Bow Charms &amp; Stone Nail Art</li>
+                            <li>Relaxing Manicure &amp; Pedicure Care</li>
+                        </ul>
+                        <a class="btn btn-navy btn-small" href="./book.html">Book Nail Session</a>
+                    </article>
+
+                    <article class="card service-card" data-category="skin">
+                        <div class="media-frame">
+                            <img class="card-img" src="./images/salon-facial-room.png" alt="Calm facial and skincare room at Elysian">
+                        </div>
+                        <span class="card-tag">Skin &amp; Beauty</span>
+                        <h3>Skin Treatments, Facials &amp; Grooming</h3>
+                        <p>Restorative skincare and complete beauty grooming performed in quiet, hygienic private rooms.</p>
+                        <ul class="card-list">
+                            <li>Hydra Facials &amp; Glow Treatments</li>
+                            <li>Relaxing Head, Face &amp; Body Massages</li>
+                            <li>Hygienic Waxing &amp; Threading</li>
+                            <li>Complete Everyday Beauty Maintenance</li>
+                        </ul>
+                        <a class="btn btn-navy btn-small" href="./book.html">Book Skin Care</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Guide Table (Tabular Data Only) -->
+        <section class="section-pad section-cream">
+            <div class="centralbox">
+                <span class="eyebrow">Quick Service Guide</span>
+                <h2>Overview of Popular Categories</h2>
+                <hr class="gold-rule">
+                <p>Because every client’s hair, skin, and occasion are unique, we discuss final pricing directly during your WhatsApp or in-salon consultation.</p>
+
+                <div class="table-wrap">
+                    <table class="service-table">
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>Popular Services</th>
+                                <th>Ideal For</th>
+                                <th>Consultation Note</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Hair Care &amp; Colour</td>
+                                <td>Layer Cut, Hair Wash, Global Colour, Highlights, Hair Spa</td>
+                                <td>Routine refresh or full hair makeover</td>
+                                <td>Tailored to hair length &amp; density</td>
+                            </tr>
+                            <tr>
+                                <td>Makeup Artistry</td>
+                                <td>Bridal, Engagement, Reception &amp; Party Makeup</td>
+                                <td>Weddings, festive events &amp; shoots</td>
+                                <td>Advance booking recommended</td>
+                            </tr>
+                            <tr>
+                                <td>Nail Studio</td>
+                                <td>Nail Extensions, Gel Polish, French &amp; Bridal Nail Art, Mani-Pedi</td>
+                                <td>Brides, parties &amp; self-care</td>
+                                <td>Customisable shapes &amp; charms</td>
+                            </tr>
+                            <tr>
+                                <td>Skin &amp; Beauty</td>
+                                <td>Hydra Facial, Relaxing Massage, Waxing, Full Grooming</td>
+                                <td>Glow prep &amp; monthly self-care</td>
+                                <td>Matched to your skin type</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="4">All treatments and multi-service packages are customisable. Call or WhatsApp 9049922243 for details.</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customisable Packages Section -->
+        <section class="section-pad section-navy">
+            <div class="centralbox">
+                <div class="text-center">
+                    <span class="eyebrow">Tailored For You</span>
+                    <h2>Customisable Salon Packages</h2>
+                    <hr class="gold-rule gold-rule-center">
+                    <p>Pick one of our popular combinations as a starting point—add, swap, or customise any service with Sukh &amp; Ashmeet before booking.</p>
+                </div>
+
+                <div class="grid-3">
+                    <article class="card-dark">
+                        <span class="card-tag">Customisable</span>
+                        <h3>Bridal &amp; Pre-Bridal Suite</h3>
+                        <p>Combine Hydra Facials, pre-bridal grooming, hair spa, nail extensions, and wedding-day makeup &amp; floral hairstyling.</p>
+                        <a class="btn btn-gold btn-small" href="./book.html">Customise This Package</a>
+                    </article>
+
+                    <article class="card-dark">
+                        <span class="card-tag">Customisable</span>
+                        <h3>Party &amp; Festive Ready</h3>
+                        <p>Mix party makeup, signature curls or braids, manicure refresh, and quick glow facials for weddings or celebrations.</p>
+                        <a class="btn btn-gold btn-small" href="./book.html">Customise This Package</a>
+                    </article>
+
+                    <article class="card-dark">
+                        <span class="card-tag">Customisable</span>
+                        <h3>Self-Care &amp; Glow Day</h3>
+                        <p>Build your own relaxing afternoon with a haircut, conditioning spa, Hydra Facial, and relaxing mani-pedi session.</p>
+                        <a class="btn btn-gold btn-small" href="./book.html">Customise This Package</a>
+                    </article>
+                </div>
+
+                <div class="card-cream text-center mt-28">
+                    <h3>Friendly Tip for Peak Hours</h3>
+                    <p>Weekends and festive dates fill quickly. Booking in advance on WhatsApp helps us reserve dedicated, unhurried time for your appointment.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="centralbox grid-3">
+            <div>
+                <h3>Elysian by Sukh &amp; Ashmeet</h3>
+                <p>Serving Indore for 20 years with complete hair, skin, makeup, nail, and customisable beauty packages in a warm, hygienic luxury space.</p>
+                <p><strong>Hours:</strong> Monday - Sunday, 11:00 AM - 8:00 PM</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./services.html">Services &amp; Packages</a></li>
+                    <li><a href="./gallery.html">Portfolio Gallery</a></li>
+                    <li><a href="./reviews.html">Google Reviews</a></li>
+                    <li><a href="./book.html">Book &amp; Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Visit &amp; Connect</h4>
+                <p>Tera Regency, 147 E, Vishnupuri Nx Colony, Vishnu Puri Colony, Indore, Madhya Pradesh 452014</p>
+                <p><strong>Phone / WhatsApp:</strong> <a href="tel:9049922243">9049922243</a></p>
+                <p><a href="https://maps.app.goo.gl/rA5EhUtUKKYXunSN7" target="_blank">Open in Google Maps</a></p>
+                <p><a href="https://www.instagram.com/elysianbysukhandashmeet?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==" target="_blank">Instagram: @elysianbysukhandashmeet</a></p>
+            </div>
+        </div>
+        <div class="centralbox footer-bottom">
+            <p>&copy; 2026 Elysian by Sukh and Ashmeet. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
